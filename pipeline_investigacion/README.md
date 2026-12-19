@@ -1,5 +1,7 @@
 # Technical Standard Protocol: Documentation-as-Code (DaC) for AI-Augmented Academic Research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25427790.svg)](https://doi.org/10.5281/zenodo.25427790)
+
 **Author:** [Omar Francisco Velázquez Juárez](https://www.linkedin.com/in/ovelazquezj/)
 **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 > You are free to share, adapt, and build upon this work. You must give appropriate credit to the original author.
