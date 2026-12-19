@@ -1,6 +1,6 @@
 # Technical Standard Protocol: Documentation-as-Code (DaC) for AI-Augmented Academic Research
 
-**Author:** [Omar Francisco Velázquez Juárez](https://www.linkedin.com/in/omar-velazquez-juarez/)
+**Author:** [Omar Francisco Velázquez Juárez](https://www.linkedin.com/in/ovelazquezj/)
 **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 > You are free to share, adapt, and build upon this work. You must give appropriate credit to the original author.
 
