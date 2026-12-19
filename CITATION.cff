@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Artículos de divulgación: ciencia ciudadana en el aula y pipeline de investigación con IA"
+abstract: >-
+  Materiales de dos artículos de divulgación: ciencia ciudadana en el aula y un pipeline de investigación asistido por IA (del prompt al pipeline). Incluye especificaciones, bitácoras, control de cambios, plantillas, bibliografía, infografía y video.
+authors:
+  - family-names: "Velazquez Juarez"
+    given-names: "Omar Francisco"
+    orcid: "https://orcid.org/0009-0000-0741-7237"
+repository-code: "https://github.com/ovelazquezj/articulos_gu"
+version: "1.0.0"
+license: CC-BY-4.0
+keywords:
+  - "citizen science"
+  - "science communication"
+  - "research pipeline"
+  - "generative AI"
+  - "education"
